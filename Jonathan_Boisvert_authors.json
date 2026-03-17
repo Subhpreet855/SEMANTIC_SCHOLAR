@@ -1,0 +1,762 @@
+{
+  "authorId": "36005264",
+  "url": "https://www.semanticscholar.org/author/36005264",
+  "name": "Bosco Yu",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 263,
+  "hIndex": 10,
+  "papers": [
+    {
+      "paperId": "6cdabc88e7b4a1ec2454df3590fa3b8b37ac592f",
+      "title": "Early-stage material properties as predictors of neural bioink performance during extrusion 3D bioprinting",
+      "year": 2026,
+      "authors": [
+        {
+          "authorId": "2237858017",
+          "name": "V. A. da Silva"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2255236707",
+          "name": "Stephanie M Willerth"
+        }
+      ]
+    },
+    {
+      "paperId": "dcd576408fedbfb871f11eaebd53675b0f675af3",
+      "title": "Automatic Exposure Volumetric Additive Manufacturing",
+      "year": 2025,
+      "authors": [
+        {
+          "authorId": "2279754288",
+          "name": "Antony Orth"
+        },
+        {
+          "authorId": "2145064725",
+          "name": "Yujie Zhang"
+        },
+        {
+          "authorId": "2339941968",
+          "name": "Katherine Houlahan"
+        },
+        {
+          "authorId": "2074266007",
+          "name": "Dan Webber"
+        },
+        {
+          "authorId": "2340514086",
+          "name": "Hao Li"
+        },
+        {
+          "authorId": "2340391571",
+          "name": "Nicolas Milliken"
+        },
+        {
+          "authorId": "2120785585",
+          "name": "Joshua J. Latimer"
+        },
+        {
+          "authorId": "2131863767",
+          "name": "Derek Aranguren van Egmond"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2279753241",
+          "name": "Jonathan Boisvert"
+        },
+        {
+          "authorId": "2247539062",
+          "name": "C. Paquet"
+        }
+      ]
+    },
+    {
+      "paperId": "ecc978f314cde11c9c82345c7335857c7363aa03",
+      "title": "Optimization of Gusset Geometry for Racecar Frame\n Design",
+      "year": 2025,
+      "authors": [
+        {
+          "authorId": "2359569741",
+          "name": "Jacob Burggraf"
+        },
+        {
+          "authorId": "2255236707",
+          "name": "Stephanie M Willerth"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        }
+      ]
+    },
+    {
+      "paperId": "5ffc2726001e6b149b90f9bf67680349b622bf7d",
+      "title": "Evaluation of an Elastomeric Honeycomb Bicycle Helmet Design to Mitigate Head Kinematics in Oblique Impacts.",
+      "year": 2024,
+      "authors": [
+        {
+          "authorId": "2242434346",
+          "name": "A. King"
+        },
+        {
+          "authorId": "122493880",
+          "name": "J. Rovt"
+        },
+        {
+          "authorId": "103688401",
+          "name": "O. Petel"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "8469900",
+          "name": "C. Quenneville"
+        }
+      ]
+    },
+    {
+      "paperId": "baac5310315fe310d7a19565ff3d99efd2b5e74d",
+      "title": "From Nature to Design: Tailoring Pure Mycelial Materials for the Needs of Tomorrow",
+      "year": 2024,
+      "authors": [
+        {
+          "authorId": "2289488910",
+          "name": "Viraj Whabi"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2144297888",
+          "name": "Jianping Xu"
+        }
+      ]
+    },
+    {
+      "paperId": "381275cc5ff07ab915645e36e10bd58f83d9cc6a",
+      "title": "The effect of annealing on trapped copper oxides in particle-particle interfaces of cold-sprayed Cu coatings",
+      "year": 2022,
+      "authors": [
+        {
+          "authorId": "78147606",
+          "name": "Jason Tam"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2135248830",
+          "name": "Weiwei Li"
+        },
+        {
+          "authorId": "48526674",
+          "name": "D. Poirier"
+        },
+        {
+          "authorId": "40508382",
+          "name": "J. Legoux"
+        },
+        {
+          "authorId": "104334760",
+          "name": "J. Giallonardo"
+        },
+        {
+          "authorId": "2098976755",
+          "name": "J. Howe"
+        },
+        {
+          "authorId": "32636431",
+          "name": "U. Erb"
+        }
+      ]
+    },
+    {
+      "paperId": "2484a52e00ad1ff28beeab11425437308c47a662",
+      "title": "Resonance vibration interventions in the femur: Experimental-numerical modelling approaches.",
+      "year": 2021,
+      "authors": [
+        {
+          "authorId": "8658658",
+          "name": "A. Presas"
+        },
+        {
+          "authorId": "31720239",
+          "name": "D. Valent\u00edn"
+        },
+        {
+          "authorId": "113943442",
+          "name": "J. Deering"
+        },
+        {
+          "authorId": "2305689",
+          "name": "M. Kampschulte"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "5938661",
+          "name": "K. Grandfield"
+        },
+        {
+          "authorId": "10737500",
+          "name": "E. Mele"
+        },
+        {
+          "authorId": "5418384",
+          "name": "C. Biehl"
+        },
+        {
+          "authorId": "4611562",
+          "name": "G. Krombach"
+        },
+        {
+          "authorId": "145187298",
+          "name": "C. Heiss"
+        },
+        {
+          "authorId": "5915101",
+          "name": "W. Bosbach"
+        }
+      ]
+    },
+    {
+      "paperId": "97c2abd8f6463de1f5acf47db1fbb56cdb0a553d",
+      "title": "The benefits of structural disorder in natural cellular solids",
+      "year": 2021,
+      "authors": [
+        {
+          "authorId": "2131863767",
+          "name": "Derek Aranguren van Egmond"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2131856587",
+          "name": "S. Choukir"
+        },
+        {
+          "authorId": "2048613124",
+          "name": "Shaohua Fu"
+        },
+        {
+          "authorId": "2156288",
+          "name": "C. V. Singh"
+        },
+        {
+          "authorId": "91379264",
+          "name": "G. Hibbard"
+        },
+        {
+          "authorId": "4555696",
+          "name": "B. Hatton"
+        }
+      ]
+    },
+    {
+      "paperId": "a77d7412bf90dd47df9f5b6485a23833270359b8",
+      "title": "Effect of Heat Treatment on Microstructure Evolution of X38CrMoV5-1 Hot-Work Tool Steel Produced by L-PBF",
+      "year": 2021,
+      "authors": [
+        {
+          "authorId": "2072429298",
+          "name": "Gregorio Carasi"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "1381800995",
+          "name": "E. Hutten"
+        },
+        {
+          "authorId": "2076677342",
+          "name": "H. Zurob"
+        },
+        {
+          "authorId": "40685347",
+          "name": "R. Casati"
+        },
+        {
+          "authorId": "2182360",
+          "name": "M. Vedani"
+        }
+      ]
+    },
+    {
+      "paperId": "cbdc946e00da0722dcecc5dd14e43979dadd123b",
+      "title": "Selective Voronoi tessellation as a method to design anisotropic and biomimetic implants.",
+      "year": 2021,
+      "authors": [
+        {
+          "authorId": "113943442",
+          "name": "J. Deering"
+        },
+        {
+          "authorId": "2048139792",
+          "name": "Kierdra I. Dowling"
+        },
+        {
+          "authorId": "118298220",
+          "name": "Liza\u2010Anastasia DiCecco"
+        },
+        {
+          "authorId": "2048141031",
+          "name": "Griffin D McLean"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "5938661",
+          "name": "K. Grandfield"
+        }
+      ]
+    },
+    {
+      "paperId": "d620ab095e410afa06b3e9cebc4175ff5a6f91f8",
+      "title": "Implant resonance and the mechanostat theory: Applications of therapeutic ultrasound for porous metallic scaffolds.",
+      "year": 2021,
+      "authors": [
+        {
+          "authorId": "113943442",
+          "name": "J. Deering"
+        },
+        {
+          "authorId": "8658658",
+          "name": "A. Presas"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "31720239",
+          "name": "D. Valent\u00edn"
+        },
+        {
+          "authorId": "145187298",
+          "name": "C. Heiss"
+        },
+        {
+          "authorId": "5915101",
+          "name": "W. Bosbach"
+        },
+        {
+          "authorId": "5938661",
+          "name": "K. Grandfield"
+        }
+      ]
+    },
+    {
+      "paperId": "15c1a6370fafa174a86ceabd075b1f00c7a2278a",
+      "title": "Response of Saos-2 osteoblast-like cells to kilohertz-resonance excitation in porous metallic scaffolds.",
+      "year": 2020,
+      "authors": [
+        {
+          "authorId": "113943442",
+          "name": "J. Deering"
+        },
+        {
+          "authorId": "8658658",
+          "name": "A. Presas"
+        },
+        {
+          "authorId": "144373056",
+          "name": "Bryan E. J. Lee"
+        },
+        {
+          "authorId": "31720239",
+          "name": "D. Valent\u00edn"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "145187298",
+          "name": "C. Heiss"
+        },
+        {
+          "authorId": "5938661",
+          "name": "K. Grandfield"
+        },
+        {
+          "authorId": "5915101",
+          "name": "W. Bosbach"
+        }
+      ]
+    },
+    {
+      "paperId": "a81c9f719807ed5ff0821de2ffc6dfb86e42203d",
+      "title": "Reducing complex microstructural heterogeneity in electrodeposited and cold sprayed copper coating junctions",
+      "year": 2020,
+      "authors": [
+        {
+          "authorId": "78147606",
+          "name": "Jason Tam"
+        },
+        {
+          "authorId": "2135248830",
+          "name": "Weiwei Li"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "48526674",
+          "name": "D. Poirier"
+        },
+        {
+          "authorId": "40508382",
+          "name": "J. Legoux"
+        },
+        {
+          "authorId": "103155737",
+          "name": "P. Lin"
+        },
+        {
+          "authorId": "49216727",
+          "name": "G. Palumbo"
+        },
+        {
+          "authorId": "104334760",
+          "name": "J. Giallonardo"
+        },
+        {
+          "authorId": "32636431",
+          "name": "U. Erb"
+        }
+      ]
+    },
+    {
+      "paperId": "b5750a373340e8d07a9d7120c14b9c8b746bfca7",
+      "title": "Microstructural characterization of copper coatings in development for application to used nuclear fuel containers",
+      "year": 2020,
+      "authors": [
+        {
+          "authorId": "2135248830",
+          "name": "Weiwei Li"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "78147606",
+          "name": "Jason Tam"
+        },
+        {
+          "authorId": "104334760",
+          "name": "J. Giallonardo"
+        },
+        {
+          "authorId": "2057722399",
+          "name": "D. Doyle"
+        },
+        {
+          "authorId": "48526674",
+          "name": "D. Poirier"
+        },
+        {
+          "authorId": "40508382",
+          "name": "J. Legoux"
+        },
+        {
+          "authorId": "103155737",
+          "name": "P. Lin"
+        },
+        {
+          "authorId": "49216727",
+          "name": "G. Palumbo"
+        },
+        {
+          "authorId": "32636431",
+          "name": "U. Erb"
+        }
+      ]
+    },
+    {
+      "paperId": "37db47afe2f5dde4689ed5bad40b74c911124d78",
+      "title": "Process\u2013Structure\u2013Property Relationships in Selective Laser Melting of Porosity Graded Gyroids",
+      "year": 2019,
+      "authors": [
+        {
+          "authorId": "2396650887",
+          "name": "Dalia Mahmoud"
+        },
+        {
+          "authorId": "52015581",
+          "name": "M. Elbestawi"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        }
+      ]
+    },
+    {
+      "paperId": "b968375cfc779f9e64c0f07cde1bb69c74d28be0",
+      "title": "Multi-scale morphological characterization of Ni foams with directional pores",
+      "year": 2019,
+      "authors": [
+        {
+          "authorId": "50111603",
+          "name": "Sukyung Lee"
+        },
+        {
+          "authorId": "78147606",
+          "name": "Jason Tam"
+        },
+        {
+          "authorId": "2135248830",
+          "name": "Weiwei Li"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "67339920",
+          "name": "H. Cho"
+        },
+        {
+          "authorId": "92386523",
+          "name": "Javad Samei"
+        },
+        {
+          "authorId": "48739019",
+          "name": "D. Wilkinson"
+        },
+        {
+          "authorId": "6096646",
+          "name": "H. Choe"
+        },
+        {
+          "authorId": "32636431",
+          "name": "U. Erb"
+        }
+      ]
+    },
+    {
+      "paperId": "bf1e8c95b79907f558bcf65138f48d582d9acf2c",
+      "title": "2019 Proceedings of the 2nd International Conference on Trauma Surgery Technology in Giessen (Germany)",
+      "year": 2019,
+      "authors": [
+        {
+          "authorId": "5915101",
+          "name": "W. Bosbach"
+        },
+        {
+          "authorId": "8658658",
+          "name": "A. Presas"
+        },
+        {
+          "authorId": "66969301",
+          "name": "Charline Roehr"
+        },
+        {
+          "authorId": "31720239",
+          "name": "D. Valent\u00edn"
+        },
+        {
+          "authorId": "1581862549",
+          "name": "J. Deering"
+        },
+        {
+          "authorId": "144373056",
+          "name": "Bryan E. J. Lee"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "5938661",
+          "name": "K. Grandfield"
+        },
+        {
+          "authorId": "138995362",
+          "name": "Thomas Loy"
+        },
+        {
+          "authorId": "9682067",
+          "name": "D. Vehlow"
+        },
+        {
+          "authorId": "2116236129",
+          "name": "Martin M\u00fcller"
+        },
+        {
+          "authorId": "3574074",
+          "name": "V. Kauschke"
+        },
+        {
+          "authorId": "4350827",
+          "name": "K. Lips"
+        },
+        {
+          "authorId": "8987259",
+          "name": "G. Wohl"
+        },
+        {
+          "authorId": "50220863",
+          "name": "L. Pravato"
+        },
+        {
+          "authorId": "14129446",
+          "name": "A. Jhirad"
+        },
+        {
+          "authorId": "1581859921",
+          "name": "Taylor deVet"
+        },
+        {
+          "authorId": "10737500",
+          "name": "E. Mele"
+        },
+        {
+          "authorId": "1401659869",
+          "name": "L. Prieto\u2010L\u00f3pez"
+        },
+        {
+          "authorId": "35119585",
+          "name": "Jiaxi Cui"
+        },
+        {
+          "authorId": "5418384",
+          "name": "C. Biehl"
+        },
+        {
+          "authorId": "7298083",
+          "name": "G. Szalay"
+        },
+        {
+          "authorId": "3222103",
+          "name": "J. Schiebl"
+        },
+        {
+          "authorId": "2079804993",
+          "name": "A. Vogel"
+        },
+        {
+          "authorId": "2054924310",
+          "name": "O. Schwarz"
+        },
+        {
+          "authorId": "1581862687",
+          "name": "J. Senge"
+        },
+        {
+          "authorId": "2863323",
+          "name": "Anna Mieczakowski"
+        },
+        {
+          "authorId": "145187298",
+          "name": "C. Heiss"
+        },
+        {
+          "authorId": "92798709",
+          "name": "H. Tankasala"
+        }
+      ]
+    },
+    {
+      "paperId": "2e169ab76c4904498a29584e3a233df3653738d1",
+      "title": "Perforation of aluminium alloy-CFRP bilayer plates under quasi-static and impact loading",
+      "year": 2018,
+      "authors": [
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "2964715",
+          "name": "V. Deshpande"
+        },
+        {
+          "authorId": "4535581",
+          "name": "N. Fleck"
+        }
+      ]
+    },
+    {
+      "paperId": "d79872ef77bef7d59b9970fd48373245a333bd53",
+      "title": "A mechanism for energy absorption: Sequential micro-kinking in ceramic reinforced aluminum alloy lattices during out-of-plane compression",
+      "year": 2018,
+      "authors": [
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "9148632",
+          "name": "K. Chien"
+        },
+        {
+          "authorId": "117803441",
+          "name": "K. A. Samk"
+        },
+        {
+          "authorId": "91379264",
+          "name": "G. Hibbard"
+        }
+      ]
+    },
+    {
+      "paperId": "2fd0f8ade95d7445b66946e499611844ed47bf57",
+      "title": "Optimizing the Compressive Strength of Strain-Hardenable Stretch-Formed Microtruss Architectures",
+      "year": 2015,
+      "authors": [
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "147184761",
+          "name": "Khaled Abu Samk"
+        },
+        {
+          "authorId": "91379264",
+          "name": "G. Hibbard"
+        }
+      ]
+    },
+    {
+      "paperId": "9e61b21c1f08817e5827187e0503259db6d8a783",
+      "title": "Architectural design in stretch-formed microtruss composites",
+      "year": 2012,
+      "authors": [
+        {
+          "authorId": "117803441",
+          "name": "K. A. Samk"
+        },
+        {
+          "authorId": "36005264",
+          "name": "Bosco Yu"
+        },
+        {
+          "authorId": "91379264",
+          "name": "G. Hibbard"
+        }
+      ]
+    }
+  ]
+}
